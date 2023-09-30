@@ -10,6 +10,13 @@ $ sudo apt update && sudo apt upgrade
 $ sudo apt install nano
 ```
 
+--- DHCP when nothing else --
+```
+ip l - list ip devices and their connections
+sudo dhclient <dev> - set device to dhcp
+ip a - get address list
+```
+
 --- Remove Telemetry ---
 
 Add to /etc/hosts via `sudo nano /etc/hosts`
